@@ -139,6 +139,8 @@ Tests use an in-memory SQLite database with `RefreshDatabase`. 44 feature tests 
 - PostTest — lifecycle, JSON column assertions
 - ChatTest — validation, 404, empty history
 
+![testing Screenshot](docs/test_local.png)
+
 ## API Documentation
 
 Generate Scribe documentation:
