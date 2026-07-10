@@ -140,6 +140,7 @@ Tests use an in-memory SQLite database with `RefreshDatabase`. 44 feature tests 
 - ChatTest — validation, 404, empty history
 
 ![testing Screenshot](docs/test_local.png)
+![postman testing Screenshot](docs/postman-testing.png)
 
 ## API Documentation
 

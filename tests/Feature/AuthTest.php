@@ -30,7 +30,7 @@ class AuthTest extends TestCase
 
     public function test_register_validates_required_fields(): void
     {
-        $response = $this->postJson('/api/register', []);
+        $response = $this->postJson('/api/register', []);   
 
         $response->assertStatus(422)
             ->assertJsonValidationErrors(['name', 'email', 'password']);
